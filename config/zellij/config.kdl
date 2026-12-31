@@ -163,7 +163,8 @@ keybinds clear-defaults=true {
         bind "Alt h" { MoveFocusOrTab "left"; }
         bind "Alt i" { MoveTab "left"; }
         bind "Alt j" { MoveFocus "down"; }
-        bind "Alt k" { MoveFocus "up"; }
+        // Unbound so Alt-k (Option+k) passes through to Micro for LSP hover (use Option+Cmd+Up or Alt+Up for focus up)
+        // bind "Alt k" { MoveFocus "up"; }
         bind "Alt l" { MoveFocusOrTab "right"; }
         bind "Alt n" { NewPane; }
         bind "Alt o" { MoveTab "right"; }
@@ -174,6 +175,8 @@ keybinds clear-defaults=true {
             Run "zellij-open-smart" "--from-keybind" {
                 floating true
                 close_on_exit true
+                width "75%"
+                height "75%"
             }
         }
         bind "Ctrl Shift q" { Quit; }
@@ -316,6 +319,22 @@ osc8_hyperlinks true
 // Default: default
 // 
 // theme "dracula"
+
+// Focused-pane frame + title in fluorescent pink (green blends in with code / PS1 colours).
+// Only frame_selected is overridden; everything else falls back to the default theme.
+// Zellij 0.45 needs base + emphasis_0..3 in each section (emphases = default theme's).
+themes {
+    focus-pink {
+        frame_selected {
+            base "#ff40c0"
+            emphasis_0 166
+            emphasis_1 51
+            emphasis_2 201
+            emphasis_3 215
+        }
+    }
+}
+theme "focus-pink"
  
 // Theme to use when the host terminal reports a dark color palette.
 // Requires `theme_light` to also be set; otherwise `theme` is used.

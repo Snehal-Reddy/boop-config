@@ -43,6 +43,13 @@ keybind = unconsumed:alt+shift+m=copy_url_to_clipboard
 keybind = alt+arrow_left=unbind
 keybind = alt+arrow_right=unbind
 
+# Map Cmd+Left/Right to Home/End (and Cmd+Shift+Left/Right to Shift+Home/End)
+# instead of Ghostty's default Ctrl+A / Ctrl+E so line navigation works in Micro, Zellij, and Bash
+keybind = super+arrow_left=csi:H
+keybind = super+arrow_right=csi:F
+keybind = super+shift+arrow_left=csi:1;2H
+keybind = super+shift+arrow_right=csi:1;2F
+
 # Unbind Ghostty default intercepts so Option+Cmd+Arrow navigation passes to Zellij
 keybind = super+alt+arrow_up=unbind
 keybind = super+alt+arrow_down=unbind

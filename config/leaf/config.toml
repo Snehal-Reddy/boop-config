@@ -1,7 +1,7 @@
 # leaf configuration file (~/.config/leaf/config.toml)
 
 # Built-in themes: arctic, forest, ocean, solarized-dark (or press Shift+T inside leaf)
-theme = "ocean"
+theme = "solarized-dark"
 
 # Press Ctrl+E inside leaf to open the file in micro at the currently visible line
 editor = 'micro +{$line}'
