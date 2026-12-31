@@ -2,6 +2,7 @@
     "clipboard": "terminal",
     "colorscheme": "gotham",
     "cursorline": false,
+    "lsp.formatOnSave": false,
     "lsp.server": "rust=rust-analyzer",
     "softwrap": true,
     "wordwrap": true

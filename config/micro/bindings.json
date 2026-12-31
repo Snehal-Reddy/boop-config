@@ -1,5 +1,7 @@
 {
+    "Alt-,": "command:goback",
     "Alt-/": "lua:comment.comment",
+    "Alt-K": "command:hover",
     "Alt-L": "lua:initlua.toggleWrap",
     "Alt-M": "lua:initlua.previewMarkdownFloating",
     "Alt-d": "command:definition",
@@ -9,6 +11,8 @@
     "Alt-r": "command:references",
     "AltLeft": "WordLeft",
     "AltRight": "WordRight",
+    "AltShiftLeft": "SelectWordLeft",
+    "AltShiftRight": "SelectWordRight",
     "CtrlSpace": "command:lspcompletion",
     "CtrlUnderscore": "lua:comment.comment",
     "F3": "FindNext",
